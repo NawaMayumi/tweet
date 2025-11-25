@@ -24005,7 +24005,7 @@ _.d=d},
 abG(){var s=0,r=A.Q(t.wL),q,p,o
 var $async$abG=A.M(function(a,b){if(a===1)return A.N(b,r)
 while(true)switch(s){case 0:s=3
-return A.U(A.aJI(A.fN("http://kmc2328.kamiyama.cc:2328/tweets")),$async$abG)
+return A.U(A.aJI(A.fN("https://kmc2328.kamiyama.cc/tweets")),$async$abG)
 case 3:o=b
 if(o.b!==200)throw A.i(A.e9("Failed to fetch tweets"))
 p=J.mT(B.cg.er(A.awa(A.avh(o.e)).er(o.w)),new A.abH(),t.BB)
@@ -78645,7 +78645,7 @@ return A.O(null,r)}})
 return A.P($async$qN,r)},
 ul(){var s=0,r=A.Q(t.H),q=this,p,o,n,m
 var $async$ul=A.M(function(a,b){if(a===1)return A.N(b,r)
-while(true)switch(s){case 0:p=A.fN("http://kmc2328.kamiyama.cc:2328/submit")
+while(true)switch(s){case 0:p=A.fN("https://kmc2328.kamiyama.cc/submit")
 o=t.N
 n=A.ar(["Content-Type","application/x-www-form-urlencoded"],o,o)
 m=A
